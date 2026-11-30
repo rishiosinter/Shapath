@@ -50,3 +50,6 @@ Without a key, Shapath works fully offline using rule-based extraction
 
 Shapath is an assistance tool, not a legal authority. Have drafts verified
 by a lawyer, notary, or relevant office before official use.
+
+---
+*Built with voice, for everyone.*
