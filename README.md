@@ -41,6 +41,11 @@ Paste an OpenAI-compatible API key in Settings and toggle "AI extraction".
 Without a key, Shapath works fully offline using rule-based extraction
 + follow-up questions.
 
+## Contributors
+
+- [@rishiosinter](https://github.com/rishiosinter) — author & maintainer
+- [@sshobith](https://github.com/sshobith)
+
 ## Disclaimer
 
 Shapath is an assistance tool, not a legal authority. Have drafts verified
