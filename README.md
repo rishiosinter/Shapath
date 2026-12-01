@@ -44,7 +44,7 @@ Without a key, Shapath works fully offline using rule-based extraction
 ## Contributors
 
 - [@rishiosinter](https://github.com/rishiosinter) — author & maintainer
-- [@shobithmc5-coder](https://github.com/shobithmc5-coder) — Shobith MC
+- [@shobithmc5-coder](https://github.com/shobithmc5-coder) — Co author
 
 ## Disclaimer
 
